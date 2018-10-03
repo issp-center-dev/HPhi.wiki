@@ -1,5 +1,5 @@
 ### Fail to compile software by CMake
-When you fail to compile software by CMake, you should directly set ``CMAKE_<lang>_COMPILER``  defined in CMake.
+When you fail to compile software by CMake, you should directly set ``CMAKE_<lang>_COMPILER``.
 Here, ``<lang>`` means a language and is set as ``C`` for C compiler, ``CXX`` for C++ compiler, ``Fortran`` for Fortran. For example, when you want to use ``g++``, you should set the variable 
 by ``cmake -DCMAKE_CXX_COMPILER=g++``.
 
